@@ -1,0 +1,93 @@
+[
+    {
+        "timestamp": "2026-08-25T15:00:59.189081",
+        "change_type": "MODIFIED",
+        "filename": "settings.json",
+        "old_hash": "e6ec9f5e4f87afe6f62f8cec0d86beaf5c0f9dc8e7a3346f46557b5e9626a3aa",
+        "new_hash": "8ab92ace1c8fac38a5660c4c8709aa16db29536a89e7e5da1af80fb254d94595"
+    },
+    {
+        "timestamp": "2026-08-25T15:01:55.185629",
+        "change_type": "DELETED",
+        "filename": "config.txt",
+        "old_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "new_hash": null
+    },
+    {
+        "timestamp": "2026-08-25T15:02:40.956835",
+        "change_type": "ADDED",
+        "filename": "test.py",
+        "old_hash": null,
+        "new_hash": "cdb7c72296bbd120a5237f663c575a830be887f0eb7287d0012a8c5c8f3c8f2d"
+    },
+    {
+        "timestamp": "25/08/2026 03:14:37 PM",
+        "change_type": "ADDED",
+        "filename": "New Text Document.txt",
+        "old_hash": null,
+        "new_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+        "timestamp": "26/08/2026 02:13:47 PM",
+        "change_type": "MODIFIED",
+        "filename": "anzil.txt",
+        "old_hash": "1331d7bfd9eae98c071f665828144800181492b0f83a60864bee963a286d9254",
+        "new_hash": "f50a5a17651e9aa28958e48ee7de5c696e13f2b905a337f5b287f91102a1fecd"
+    },
+    {
+        "timestamp": "26/08/2026 02:14:34 PM",
+        "change_type": "DELETED",
+        "filename": "config.txt",
+        "old_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "new_hash": null
+    },
+    {
+        "timestamp": "26/08/2026 02:15:00 PM",
+        "change_type": "ADDED",
+        "filename": "hi",
+        "old_hash": null,
+        "new_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+        "timestamp": "26/08/2026 03:59:15 PM",
+        "change_type": "MODIFIED",
+        "filename": "anzil.txt",
+        "old_hash": "f50a5a17651e9aa28958e48ee7de5c696e13f2b905a337f5b287f91102a1fecd",
+        "new_hash": "55eb9d875aad7625fea7dd5d323e409d7f2413dfedd2d57ea74d86a2d9a92514"
+    },
+    {
+        "timestamp": "26/08/2026 03:59:32 PM",
+        "change_type": "MODIFIED",
+        "filename": "anzil.txt",
+        "old_hash": "f50a5a17651e9aa28958e48ee7de5c696e13f2b905a337f5b287f91102a1fecd",
+        "new_hash": "bfd3eb42d5a99dff6888a4525e89085c2d3b4e47ba4395104613bbe12d1ccd67"
+    },
+    {
+        "timestamp": "27/08/2026 09:14:34 PM",
+        "change_type": "MODIFIED",
+        "filename": "config.txt",
+        "old_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "new_hash": "18cdc7ba2e29eced0cd23d07e2aea71184b26bb86c2e2124d7ae14a2e47c4921"
+    },
+    {
+        "timestamp": "27/08/2026 09:16:51 PM",
+        "change_type": "DELETED",
+        "filename": "config.txt",
+        "old_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "new_hash": null
+    },
+    {
+        "timestamp": "27/08/2026 09:18:06 PM",
+        "change_type": "MODIFIED",
+        "filename": "config.txt",
+        "old_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "new_hash": "18cdc7ba2e29eced0cd23d07e2aea71184b26bb86c2e2124d7ae14a2e47c4921"
+    },
+    {
+        "timestamp": "27/08/2026 09:18:22 PM",
+        "change_type": "ADDED",
+        "filename": "test.py",
+        "old_hash": null,
+        "new_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+]
