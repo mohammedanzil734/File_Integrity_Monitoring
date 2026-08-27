@@ -224,7 +224,7 @@ Because it was not present in the original baseline, the system identified it as
 
 Result:
 
-![Output](images/addded.png)
+![Output](images/added.png)
 
 Again, the alert was logged, emailed, and converted into a Jira ticket.
 
