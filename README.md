@@ -324,6 +324,11 @@ Configure the `.env` file.
 Then run:
 
 ```bash
+python src/hash_generator.py
+```
+and then:
+
+```bash
 python src/fim_hash.py
 ```
 
