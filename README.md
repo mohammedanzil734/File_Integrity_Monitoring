@@ -251,7 +251,8 @@ Again, the alert was logged, emailed, and converted into a Jira ticket.
 fim-project/
 │
 ├── src/
-│   └── fim_hash.py
+│   └── fim_hash.py // Actual Hash Comparing Script
+    ├── hash_generator.py // Baseline Generating Script
     ├── hashes.json
     ├── alerts.json
 │
